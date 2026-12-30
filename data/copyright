@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Roxy Terminal
+Source: https://github.com/RicardoSync/roxy-terminal
+
+Files: *
+Copyright: 2026 Ricardo Escobedo
+License: GPL-3
+ Roxy Terminal es software libre: puedes redistribuirlo y modificarlo según
+ los términos de la Licencia Pública General de GNU, versión 3, publicada por
+ la Free Software Foundation. Se distribuye sin ninguna garantía.
+ .
+ En Debian, el texto completo está en /usr/share/common-licenses/GPL-3.

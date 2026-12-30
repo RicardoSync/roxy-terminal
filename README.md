@@ -32,7 +32,7 @@ disponible en los repositorios del equipo.
 Descarga el `.deb` de la página de *Releases* y, en la carpeta donde quedó:
 
 ```sh
-sudo apt install ./roxy-terminal_0.1.0_amd64.deb
+sudo apt install ./roxy-terminal_0.1.1_amd64.deb
 ```
 
 Pendiente: grupos de servidores, túneles e importar `~/.ssh/config`.
@@ -116,3 +116,9 @@ se pregunta antes de reemplazarlo.
 ## Autor
 
 Ricardo Escobedo ([@RicardoSync](https://github.com/RicardoSync))
+
+## Licencia
+
+© 2026 Ricardo Escobedo. Software libre bajo la [GPL-3.0](LICENSE): puedes usarlo,
+modificarlo y compartirlo; si distribuyes una versión modificada, tiene que llevar la
+misma licencia y ofrecer su código.

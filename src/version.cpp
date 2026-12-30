@@ -16,7 +16,7 @@ const char* const kDescripcion =
     "Conéctate a tus servidores por SSH, mueve y edita sus archivos, y guarda llaves y contraseñas cifradas. "
     "Todo en un solo lugar.";
 const char* const kDesarrollador = "Ricardo Escobedo";
-const char* const kLicencia = "";
+const char* const kLicencia = "GPL-3.0";
 const char* const kWeb = "";
 
 namespace {
