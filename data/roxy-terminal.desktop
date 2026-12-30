@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=@APP_NOMBRE@
+Comment=Servidores SSH, llaves y archivos por SFTP
+Exec=roxy-terminal
+Icon=roxy-terminal
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=ssh;sftp;terminal;servidor;
+StartupNotify=true
